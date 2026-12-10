@@ -369,6 +369,16 @@
     "url": "https://www.puntoticket.com/los-tres",
     "venue": "Club Hípico - Santiago Centro"
   },
+  "0e2641b302e9860f": {
+    "event_date": "2026-12-13",
+    "genre": "F",
+    "id": "0e2641b302e9860f",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
+    "source": "puntoticket",
+    "title": "Polideportivo La Granja/ FútbolColo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura13 de diciembre 2026",
+    "url": "https://www.puntoticket.com/evento/campeonato-futsal-anfp2026-final-clausura",
+    "venue": "Polideportivo La Granja"
+  },
   "0e65767627155935": {
     "event_date": "2027-03-29",
     "genre": "Rock Pixies",
@@ -430,10 +440,10 @@
     "venue": "Quinta Vergara - Viña Del Mar"
   },
   "109635576852cfe8": {
-    "event_date": "2027-02-23",
+    "event_date": "2027-03-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "109635576852cfe8",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 2027 23 de febrero 2027 Santander Arena - Santiago Centro / Regional Mexicano Fuerza Regida Cúpula Parque O'Higgins - Santiago Centro",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ MetalCavalera Chaos A.D.04 de marzo 2027",
     "url": "https://www.puntoticket.com/cavalera-chaos-en-chile",
@@ -880,14 +890,14 @@
     "venue": "Claro Arena - Las Condes"
   },
   "223f0390119bc0ff": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "223f0390119bc0ff",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Estadio El Teniente - Rancagua/ FútbolUniversidad de Chile vs. Coquimbo Unido - Copa Chile Coca-Cola Sin Azúcar - Semifinales Vuelta10 de diciembre 2026",
     "url": "https://www.puntoticket.com/evento/universidad-de-chile-vs-coquimbo-copachile",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "2244e12cb203d161": {
     "event_date": "2026-12-20",
@@ -1040,14 +1050,14 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "28be448a56226674": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "28be448a56226674",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Fortin Cruzado, San Carlos de Apoquindo - Las Condes/ FútbolEscuela Fútbol UC - Campamento Kinder Verano 202715 de enero 2027",
     "url": "https://www.puntoticket.com/evento/escuela-futbol-uc-campamento-verano-kinder-2027",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "28c4f4a2fbe91c2a": {
     "event_date": "2026-12-13",
@@ -1060,14 +1070,14 @@
     "venue": "Hipódromo Chile - Independencia"
   },
   "290b6adcdf016fed": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "290b6adcdf016fed",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ HumorPastor Rocha02 de septiembre 2027",
     "url": "https://www.puntoticket.com/pastor-rocha",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "2912e2323783402e": {
     "event_date": "2026-09-20",
@@ -1480,14 +1490,14 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "39628ba23955659f": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "39628ba23955659f",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ Indie RockEl Mató a un Policía Motorizado24 de abril 2027",
     "url": "https://www.puntoticket.com/evento/el-mato-un-policia-motorizado-caupolican",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "399a901694622299": {
     "event_date": "2027-03-29",
@@ -1550,14 +1560,14 @@
     "venue": null
   },
   "3bf9739ce12fe9b3": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "3bf9739ce12fe9b3",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Estadio Nacional - Ñuñoa/ SinfoníaConcierto Sinfónico Nacional19 de diciembre 2026",
     "url": "https://www.puntoticket.com/concierto-sinfonico-nacional",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "3c4f5f5903179ac0": {
     "event_date": "2027-06-11",
@@ -1880,14 +1890,14 @@
     "venue": "Parque Ciudad Empresarial - Huechuraba"
   },
   "487f120d3edb7e4d": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "487f120d3edb7e4d",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Casa Comedia - Providencia/ Stand UpRODRIGO GONZALEZ Y MAURICIO FLORES - UN ABRAZO PARA SOL22 de diciembre 2026",
     "url": "https://www.puntoticket.com/evento/un-abrazo-para-sol",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "487f8424aa62ee2c": {
     "event_date": "2026-12-05",
@@ -1900,14 +1910,14 @@
     "venue": "Espacio Riesco - Huechuraba"
   },
   "48f5c8719d5186d1": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "48f5c8719d5186d1",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ SerieRaza Brava - Serie16 de diciembre 2026",
     "url": "https://www.puntoticket.com/raza-brava",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "491d60b49bc604d2": {
     "event_date": "2026-12-19",
@@ -1930,14 +1940,14 @@
     "venue": null
   },
   "495b2e7eec2523f7": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "495b2e7eec2523f7",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ FestivalFree Cover16 de julio 2027",
     "url": "https://www.puntoticket.com/free-cover-2027",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "49976f3cb0b75870": {
     "event_date": "2027-11-04",
@@ -1960,14 +1970,14 @@
     "venue": "Claro Arena - Las Condes"
   },
   "4a03ce136a953329": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "4a03ce136a953329",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Teatro Aula Magna - USM Valparaíso/ MurgaAgárrate Catalina24 de abril 2027",
     "url": "https://www.puntoticket.com/agarrate-catalina-2027",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "4a32961437c19bec": {
     "event_date": "2027-03-19",
@@ -2800,14 +2810,14 @@
     "venue": "Teatro Coliseo - Santiago Centro"
   },
   "6e32d4e98b104e6b": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "6e32d4e98b104e6b",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Estadio Fiscal de Talca - Maule/ FútbolColo-Colo vs. O'Higgins - Copa Chile Coca-Cola Sin Azúcar - Semifinal Vuelta10 de diciembre 2026",
     "url": "https://www.puntoticket.com/evento/BYN298",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "6e7ed72e688cfd5a": {
     "event_date": "2026-10-21",
@@ -3280,10 +3290,10 @@
     "venue": "Estadio El Teniente - Rancagua"
   },
   "800496ca93df0cf8": {
-    "event_date": "2027-02-23",
+    "event_date": "2027-03-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "800496ca93df0cf8",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 2027 23 de febrero 2027 Santander Arena - Santiago Centro / Regional Mexicano Fuerza Regida Cúpula Parque O'Higgins - Santiago Centro",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RockEpica - Rhapsody - The Final Shows06 de marzo 2027",
     "url": "https://www.puntoticket.com/epica-rhapsody",
@@ -3450,14 +3460,14 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "85757a6f9f654fdf": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "85757a6f9f654fdf",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "-/ FiestaPiknic ElectronikEnero 2027 - Abril 2027",
     "url": "https://www.puntoticket.com/piknicelectronik",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "8583062f499c08af": {
     "event_date": "2026-10-03",
@@ -3780,14 +3790,14 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "918cce182775584a": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "918cce182775584a",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Ramblas - Providencia/ Rock ChilenoLos Martin Revolver - En Sala Ramblas30 de diciembre 2026",
     "url": "https://www.puntoticket.com/evento/en-sala-ramblas-los-martin-revolver",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "91fda57d237bc7de": {
     "event_date": "2026-12-10",
@@ -3950,14 +3960,14 @@
     "venue": "Estadio Nacional - Ñuñoa"
   },
   "974d05b98628921d": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "974d05b98628921d",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Teatro Zoco - Lo Barnechea/ TeatroAbonos Flexibles Zocos02 de diciembre 2027",
     "url": "https://www.puntoticket.com/abono-flexible-zoco",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "9761d89f66a94727": {
     "event_date": "2027-01-08",
@@ -5350,14 +5360,14 @@
     "venue": "Rancheras"
   },
   "c62e1951d0dce735": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "c62e1951d0dce735",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Freedom - Recoleta/ EspecialesBest Of 202611 de diciembre 2026",
     "url": "https://www.puntoticket.com/evento/best-of-2026-freedom-dic-2026",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "c648deffc77ffafa": {
     "event_date": "2027-04-18",
@@ -5630,14 +5640,14 @@
     "venue": "Infantil"
   },
   "cda77be6405d8138": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "cda77be6405d8138",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Teatro Coliseo - Santiago Centro/ Post-PunkPeter Hook & The Light - En Teatro Coliseo11 de marzo 2027",
     "url": "https://www.puntoticket.com/evento/peter-hook-the-light-teatro-coliseo",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "cdccb44a0fcc4001": {
     "event_date": "2026-11-08",
@@ -6870,14 +6880,14 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "f848a1b1653a4cb4": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2026-12-13",
+    "genre": "F",
     "id": "f848a1b1653a4cb4",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
     "source": "puntoticket",
     "title": "Teatro Municipal de Santiago - Santiago Centro/ RockStewart Copeland - Police Deranged for Orchestra08 de octubre 2027",
     "url": "https://www.puntoticket.com/evento/stewart-copeland-2027",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Polideportivo La Granja"
   },
   "f8aa4bea6900aeb2": {
     "event_date": "2026-11-20",
@@ -6890,14 +6900,14 @@
     "venue": "Centro de Eventos Basel - Independencia"
   },
   "f9007a8a84c07b60": {
-    "event_date": "2027-04-24",
-    "genre": "Murga Ag",
+    "event_date": "2027-03-19",
+    "genre": "Festival Festival Internacional de la Canci",
     "id": "f9007a8a84c07b60",
-    "raw_context": "Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Estadio El Teniente - Rancagua / Fútbol Universida",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
     "source": "puntoticket",
     "title": "Teatro Coliseo - Santiago Centro/ RockLa Floripondio + Hesse Kassel02 de enero 2027",
     "url": "https://www.puntoticket.com/evento/lafloripondio-hessekassel",
-    "venue": "Teatro Aula Magna - USM Valparaíso"
+    "venue": "Quinta Vergara - Viña Del Mar"
   },
   "f9be02403eb5b6e0": {
     "event_date": "2026-10-06",
