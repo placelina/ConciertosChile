@@ -160,10 +160,10 @@
     "venue": "Estadio Monumental - Macul"
   },
   "0516862c8ecc850d": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "0516862c8ecc850d",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopLali + Miranda! - BOM [ BAILAR O MORIR TOUR ]14 de febrero 2027",
     "url": "https://www.puntoticket.com/miranda-y-lali-2027",
@@ -370,14 +370,14 @@
     "venue": "Club Hípico - Santiago Centro"
   },
   "0e2641b302e9860f": {
-    "event_date": "2026-12-13",
+    "event_date": "2027-10-29",
     "genre": "F",
     "id": "0e2641b302e9860f",
-    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
     "source": "puntoticket",
     "title": "Polideportivo La Granja/ FútbolColo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura13 de diciembre 2026",
     "url": "https://www.puntoticket.com/evento/campeonato-futsal-anfp2026-final-clausura",
-    "venue": "Polideportivo La Granja"
+    "venue": "Claro Arena - Las Condes"
   },
   "0e65767627155935": {
     "event_date": "2027-03-29",
@@ -410,10 +410,10 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "0fd3d18dc6902b42": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "0fd3d18dc6902b42",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ FestivalCaribe Music Fest21 de diciembre 2026",
     "url": "https://www.puntoticket.com/caribe-music-fest-2026",
@@ -440,10 +440,10 @@
     "venue": "Quinta Vergara - Viña Del Mar"
   },
   "109635576852cfe8": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "109635576852cfe8",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ MetalCavalera Chaos A.D.04 de marzo 2027",
     "url": "https://www.puntoticket.com/cavalera-chaos-en-chile",
@@ -518,6 +518,16 @@
     "title": "La Diabla Bar - San Felipe/ RockSexual Democracia - En La Diabla Bar05 de diciembre 2026",
     "url": "https://www.puntoticket.com/evento/sexual-democracia-en-la-diabla-bar",
     "venue": "Teatro Caupolicán - Santiago Centro"
+  },
+  "147071102e74c419": {
+    "event_date": "2027-10-29",
+    "genre": "F",
+    "id": "147071102e74c419",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "source": "puntoticket",
+    "title": "Teatro Caupolicán - Santiago Centro/ VallenatoElder Dayan + Enaldo Barrera - 2 Generaciones, 2 Leyendas06 de marzo 2027",
+    "url": "https://www.puntoticket.com/evento/2-generaciones-2-leyendas-teatro-caupolican-marzo-2027",
+    "venue": "Claro Arena - Las Condes"
   },
   "14a70ad4fff4e1b2": {
     "event_date": "2026-09-12",
@@ -989,6 +999,16 @@
     "url": "https://www.puntoticket.com/evento/jet-2027-south-america-tour",
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
+  "26bf4e8e2a5c40b4": {
+    "event_date": "2027-10-29",
+    "genre": "F",
+    "id": "26bf4e8e2a5c40b4",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "source": "puntoticket",
+    "title": "Santander Arena - Santiago Centro/ RománticoAlejandro Sanz04 de marzo 2027",
+    "url": "https://www.puntoticket.com/alejandro-sanz-live-scl-2027",
+    "venue": "Claro Arena - Las Condes"
+  },
   "26da08407d5a283f": {
     "event_date": "2026-09-20",
     "genre": "Bachata Romeo Santos y Prince Royce",
@@ -1050,14 +1070,14 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "28be448a56226674": {
-    "event_date": "2026-12-13",
+    "event_date": "2027-10-29",
     "genre": "F",
     "id": "28be448a56226674",
-    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
     "source": "puntoticket",
     "title": "Fortin Cruzado, San Carlos de Apoquindo - Las Condes/ FútbolEscuela Fútbol UC - Campamento Kinder Verano 202715 de enero 2027",
     "url": "https://www.puntoticket.com/evento/escuela-futbol-uc-campamento-verano-kinder-2027",
-    "venue": "Polideportivo La Granja"
+    "venue": "Claro Arena - Las Condes"
   },
   "28c4f4a2fbe91c2a": {
     "event_date": "2026-12-13",
@@ -1070,14 +1090,14 @@
     "venue": "Hipódromo Chile - Independencia"
   },
   "290b6adcdf016fed": {
-    "event_date": "2026-12-13",
+    "event_date": "2027-10-29",
     "genre": "F",
     "id": "290b6adcdf016fed",
-    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ HumorPastor Rocha02 de septiembre 2027",
     "url": "https://www.puntoticket.com/pastor-rocha",
-    "venue": "Polideportivo La Granja"
+    "venue": "Claro Arena - Las Condes"
   },
   "2912e2323783402e": {
     "event_date": "2026-09-20",
@@ -1150,10 +1170,10 @@
     "venue": "Movistar Arena - Santiago Centro"
   },
   "2b2dbb67fd445c28": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "2b2dbb67fd445c28",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Espacio Riesco - Huechuraba/ Techno44 | KOBOSIL ALL NIGHT LONG X Respira17 de julio 2027",
     "url": "https://www.puntoticket.com/44-kobosil-all-night-long",
@@ -1170,10 +1190,10 @@
     "venue": "Teatro Coliseo - Santiago Centro"
   },
   "2b720fb61455f895": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "2b720fb61455f895",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopMaluma - Loco x Volver",
     "url": "https://www.puntoticket.com/maluma-2027",
@@ -1188,6 +1208,16 @@
     "title": "Claro Arena - Las Condes/ DeportesEstudiantes vs Universidad Católica - Watch Party - Lounge Claro11 de agosto 2026",
     "url": "https://www.puntoticket.com/watch-party-estudiantes-uc-copalibertadores",
     "venue": "Espacio Riesco - Huechuraba"
+  },
+  "2be3c39120006a76": {
+    "event_date": "2027-10-29",
+    "genre": "F",
+    "id": "2be3c39120006a76",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "source": "puntoticket",
+    "title": "Teatro Coliseo - Santiago Centro/ EspecialesNoelia Pace - Presenta MEDIUMNIDAD12 de junio 2027",
+    "url": "https://www.puntoticket.com/noelia-pace-chile",
+    "venue": "Claro Arena - Las Condes"
   },
   "2c42d5357032486c": {
     "event_date": "2026-08-16",
@@ -1420,10 +1450,10 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "36a724b7fa4f0263": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "36a724b7fa4f0263",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ ReggaetónJere Klein - El Llamado11 de diciembre 2026",
     "url": "https://www.puntoticket.com/el-llamado-jere-klein-2026",
@@ -1560,14 +1590,14 @@
     "venue": null
   },
   "3bf9739ce12fe9b3": {
-    "event_date": "2026-12-13",
+    "event_date": "2027-10-29",
     "genre": "F",
     "id": "3bf9739ce12fe9b3",
-    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
     "source": "puntoticket",
     "title": "Estadio Nacional - Ñuñoa/ SinfoníaConcierto Sinfónico Nacional19 de diciembre 2026",
     "url": "https://www.puntoticket.com/concierto-sinfonico-nacional",
-    "venue": "Polideportivo La Granja"
+    "venue": "Claro Arena - Las Condes"
   },
   "3c4f5f5903179ac0": {
     "event_date": "2027-06-11",
@@ -1680,10 +1710,10 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "3f76fe353ec82b12": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "3f76fe353ec82b12",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Espacio Riesco - Huechuraba/ TechnoRespira Presenta Kuko y Johannes Schuster29 de enero 2027",
     "url": "https://www.puntoticket.com/respirapresenta-kuko-y-johannes-schuster",
@@ -1770,10 +1800,10 @@
     "venue": "Estadio Monumental - Macul"
   },
   "43282729b784c0f7": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "43282729b784c0f7",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ CumbiaNoche de Cumbión - Con Chico Trujillo15 de enero 2027",
     "url": "https://www.puntoticket.com/evento/noche-de-cumbion-teatro-caupolican-ene-2027",
@@ -1910,14 +1940,14 @@
     "venue": "Espacio Riesco - Huechuraba"
   },
   "48f5c8719d5186d1": {
-    "event_date": "2026-12-13",
+    "event_date": "2027-10-29",
     "genre": "F",
     "id": "48f5c8719d5186d1",
-    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ SerieRaza Brava - Serie16 de diciembre 2026",
     "url": "https://www.puntoticket.com/raza-brava",
-    "venue": "Polideportivo La Granja"
+    "venue": "Claro Arena - Las Condes"
   },
   "491d60b49bc604d2": {
     "event_date": "2026-12-19",
@@ -1940,14 +1970,14 @@
     "venue": null
   },
   "495b2e7eec2523f7": {
-    "event_date": "2026-12-13",
+    "event_date": "2027-10-29",
     "genre": "F",
     "id": "495b2e7eec2523f7",
-    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ FestivalFree Cover16 de julio 2027",
     "url": "https://www.puntoticket.com/free-cover-2027",
-    "venue": "Polideportivo La Granja"
+    "venue": "Claro Arena - Las Condes"
   },
   "49976f3cb0b75870": {
     "event_date": "2027-11-04",
@@ -1970,20 +2000,20 @@
     "venue": "Claro Arena - Las Condes"
   },
   "4a03ce136a953329": {
-    "event_date": "2026-12-13",
+    "event_date": "2027-10-29",
     "genre": "F",
     "id": "4a03ce136a953329",
-    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
     "source": "puntoticket",
     "title": "Teatro Aula Magna - USM Valparaíso/ MurgaAgárrate Catalina24 de abril 2027",
     "url": "https://www.puntoticket.com/agarrate-catalina-2027",
-    "venue": "Polideportivo La Granja"
+    "venue": "Claro Arena - Las Condes"
   },
   "4a32961437c19bec": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "4a32961437c19bec",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RománticoSin Bandera - Escenas Tour 202702 de marzo 2027",
     "url": "https://www.puntoticket.com/sin-bandera",
@@ -2000,10 +2030,10 @@
     "venue": "Claro Arena - Las Condes"
   },
   "4a6318f851829a16": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "4a6318f851829a16",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ BolerosCatalina y Las Bordonas de Oro 202611 de diciembre 2026",
     "url": "https://www.puntoticket.com/catalina-y-las-bordonas-de-oro-2026",
@@ -2060,10 +2090,10 @@
     "venue": "Movistar Arena - Santiago Centro"
   },
   "4c74b3364eda2d8b": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "4c74b3364eda2d8b",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ Pop PunkSimple Plan08 de mayo 2027",
     "url": "https://www.puntoticket.com/simple-plan-2027",
@@ -2128,6 +2158,16 @@
     "title": "Estadio Municipal de la Pintana/ FútbolColo-Colo vs. D. Iquique - Liga Femenina - Cuartos de Final04 de octubre 2026",
     "url": "https://www.puntoticket.com/evento/colo-colo-vs-deportes-iquique-ligafemenina-2026",
     "venue": "Teatro Coliseo - Santiago Centro"
+  },
+  "50a3da9c7f29e11e": {
+    "event_date": "2027-10-29",
+    "genre": "F",
+    "id": "50a3da9c7f29e11e",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "source": "puntoticket",
+    "title": "Cúpula Parque O'Higgins - Santiago Centro/ SambaTURMA DO PAGODE05 de marzo 2027",
+    "url": "https://www.puntoticket.com/evento/turma-do-pagode-cupula-mar-2027",
+    "venue": "Claro Arena - Las Condes"
   },
   "5124409cbcc2e65b": {
     "event_date": "2027-02-12",
@@ -2260,10 +2300,10 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "57c93f0898efb609": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "57c93f0898efb609",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ ReggaetónJay Wheeler - World Tour Jay Wheeler",
     "url": "https://www.puntoticket.com/jay-wheeler",
@@ -2380,10 +2420,10 @@
     "venue": "Espacio Riesco - Huechuraba"
   },
   "5c8adfab461093b3": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "5c8adfab461093b3",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RománticoIsabel Pantoja25 de mayo 2027",
     "url": "https://www.puntoticket.com/isabel-pantoja",
@@ -2450,20 +2490,20 @@
     "venue": "Estadio Monumental - Macul"
   },
   "5daaeced2612a01e": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "5daaeced2612a01e",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopPitbull11 de febrero 2027",
     "url": "https://www.puntoticket.com/pitbull-live-scl-2027",
     "venue": "Quinta Vergara - Viña Del Mar"
   },
   "5de1090c2ebcb06a": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "5de1090c2ebcb06a",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Teatro Coliseo - Santiago Centro/ MetalTarja - Frisson Live 202707 de junio 2027",
     "url": "https://www.puntoticket.com/tarja",
@@ -2578,6 +2618,16 @@
     "title": "Fortin Cruzado, San Carlos de Apoquindo - Las Condes/ FútbolEscuela Fútbol UC - Programa Tradicional - Ciclo Primavera 2026Desde el 21 de julio al 22 de Noviembre",
     "url": "https://www.puntoticket.com/evento/programa-tradicional-ciclo-primavera-2026",
     "venue": "Cúpula Parque O'Higgins - Santiago Centro"
+  },
+  "660f4136f69f1abc": {
+    "event_date": "2027-02-23",
+    "genre": "Festival Festival Internacional de la Canci",
+    "id": "660f4136f69f1abc",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "source": "puntoticket",
+    "title": "Santander Arena - Santiago Centro/ RancherasJessi Uribe27 de junio 2027",
+    "url": "https://www.puntoticket.com/jessi-uribe-2027",
+    "venue": "Quinta Vergara - Viña Del Mar"
   },
   "661d2c38c4598420": {
     "event_date": "2027-11-03",
@@ -3080,10 +3130,10 @@
     "venue": "Centro de Eventos Basel - Independencia"
   },
   "77c12673fe9c15dc": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "77c12673fe9c15dc",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RománticoRicardo Montaner - El Último Regreso18 de marzo 2027",
     "url": "https://www.puntoticket.com/ricardo-montaner-el-ultimo-regreso-2027",
@@ -3140,10 +3190,10 @@
     "venue": "Espacio Riesco - Huechuraba"
   },
   "7a6c8f0a0a1d221b": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "7a6c8f0a0a1d221b",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Teatro Coliseo - Santiago Centro/ PopKatseye - EL GRAN CONCIERTO, TRIBUTE EXPERIENCE TOUR",
     "url": "https://www.puntoticket.com/katseye-el-gran-concierto-tribute-experience-tour",
@@ -3220,10 +3270,10 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "7d9cc86d2e570729": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "7d9cc86d2e570729",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ ReggaetónNicky Jam20 de mayo 2027",
     "url": "https://www.puntoticket.com/nicky-jam",
@@ -3270,10 +3320,10 @@
     "venue": "Teatro La Cúpula - Santiago Centro"
   },
   "7f50d5a1076c6789": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "7f50d5a1076c6789",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RockEurope - Come this madness South American Tour 2027 Special Guest: Jayler18 de abril 2027",
     "url": "https://www.puntoticket.com/europe",
@@ -3290,10 +3340,10 @@
     "venue": "Estadio El Teniente - Rancagua"
   },
   "800496ca93df0cf8": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "800496ca93df0cf8",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RockEpica - Rhapsody - The Final Shows06 de marzo 2027",
     "url": "https://www.puntoticket.com/epica-rhapsody",
@@ -3460,14 +3510,14 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "85757a6f9f654fdf": {
-    "event_date": "2026-12-13",
+    "event_date": "2027-10-29",
     "genre": "F",
     "id": "85757a6f9f654fdf",
-    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
     "source": "puntoticket",
     "title": "-/ FiestaPiknic ElectronikEnero 2027 - Abril 2027",
     "url": "https://www.puntoticket.com/piknicelectronik",
-    "venue": "Polideportivo La Granja"
+    "venue": "Claro Arena - Las Condes"
   },
   "8583062f499c08af": {
     "event_date": "2026-10-03",
@@ -3510,10 +3560,10 @@
     "venue": "Claro Arena - Las Condes"
   },
   "879986068d0c6aa0": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "879986068d0c6aa0",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ Pop LatinoAna Gabriel - Tour 2027 Claro de Luna",
     "url": "https://www.puntoticket.com/ana-gabriel",
@@ -3729,6 +3779,16 @@
     "url": "https://www.puntoticket.com/tito-el-bambino-2026",
     "venue": "Santander Arena - Santiago Centro"
   },
+  "8ebd1d0ca6f85308": {
+    "event_date": "2027-10-29",
+    "genre": "F",
+    "id": "8ebd1d0ca6f85308",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "source": "puntoticket",
+    "title": "Teatro Caupolicán - Santiago Centro/ Música Popular ColombianaLa noche de los Agropecuarios en Chile30 de abril 2027",
+    "url": "https://www.puntoticket.com/la-noche-de-los-agropecuarios-2026",
+    "venue": "Claro Arena - Las Condes"
+  },
   "8f0399cf7d6a77ac": {
     "event_date": "2027-06-11",
     "genre": "Rom",
@@ -3778,6 +3838,16 @@
     "title": "Parque Araucano - Las Condes/ ExperienciaWANDERLUST STGO 202607 de noviembre 2026",
     "url": "https://www.puntoticket.com/wanderlust-stgo-2026",
     "venue": "Teatro Coliseo - Santiago Centro"
+  },
+  "90bbf56c6b9ecdb4": {
+    "event_date": "2027-02-23",
+    "genre": "Festival Festival Internacional de la Canci",
+    "id": "90bbf56c6b9ecdb4",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "source": "puntoticket",
+    "title": "Santander Arena - Santiago Centro/ PopJuanes29 de octubre 2027",
+    "url": "https://www.puntoticket.com/juanes-2027",
+    "venue": "Quinta Vergara - Viña Del Mar"
   },
   "9128c58a48ce5564": {
     "event_date": "2026-11-19",
@@ -3860,10 +3930,10 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "946a5b8109f1dbb8": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "946a5b8109f1dbb8",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ ReggaeCultura Profética25 de abril 2027",
     "url": "https://www.puntoticket.com/cultura-profetica-2027",
@@ -4250,10 +4320,10 @@
     "venue": "Fiesta Electrónica"
   },
   "a1a0f8839bfc0af8": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "a1a0f8839bfc0af8",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopBabymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO",
     "url": "https://www.puntoticket.com/babymonster-live-scl-2027",
@@ -4440,10 +4510,10 @@
     "venue": "Teatro Coliseo - Santiago Centro"
   },
   "a978fc48093e81ca": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "a978fc48093e81ca",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ UrbanoLa Reina del Flow16 de diciembre 2026",
     "url": "https://www.puntoticket.com/la-reina-del-flow-santander-arena-2026",
@@ -5110,10 +5180,10 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "c03a318f8087027e": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "c03a318f8087027e",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ UrbanoRels B",
     "url": "https://www.puntoticket.com/rels-b",
@@ -5210,10 +5280,10 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "c24b30e01b29b98f": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "c24b30e01b29b98f",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ Pop LatinoLos Vasquez - El Último Movistar Arena12 de diciembre 2026",
     "url": "https://www.puntoticket.com/los-vasquez-el-ultimo-movistar-2026",
@@ -5248,6 +5318,16 @@
     "title": "Teatro Teletón - Santiago Centro/ HumorEncuentros con Kramer - Santiago - Caja Los Andes05 de diciembre 2026",
     "url": "https://www.puntoticket.com/evento/TBT010",
     "venue": "Santander Arena - Santiago Centro"
+  },
+  "c3a1e66276797153": {
+    "event_date": "2027-10-29",
+    "genre": "F",
+    "id": "c3a1e66276797153",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "source": "puntoticket",
+    "title": "Teatro Coliseo - Santiago Centro/ RockLa Floripondio + Hesse Kassel02 de enero 2027",
+    "url": "https://www.puntoticket.com/lafloripondio-hessekassel",
+    "venue": "Claro Arena - Las Condes"
   },
   "c3a80808e18571d7": {
     "event_date": "2026-11-10",
@@ -5320,10 +5400,10 @@
     "venue": "Polideportivo La Granja"
   },
   "c50d40f99c2636c7": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "c50d40f99c2636c7",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ Rock/MetalTill Lindemann - World Tour 2027",
     "url": "https://www.puntoticket.com/till-lindemann-live-scl-2027",
@@ -5360,14 +5440,14 @@
     "venue": "Rancheras"
   },
   "c62e1951d0dce735": {
-    "event_date": "2026-12-13",
+    "event_date": "2027-10-29",
     "genre": "F",
     "id": "c62e1951d0dce735",
-    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
     "source": "puntoticket",
     "title": "Freedom - Recoleta/ EspecialesBest Of 202611 de diciembre 2026",
     "url": "https://www.puntoticket.com/evento/best-of-2026-freedom-dic-2026",
-    "venue": "Polideportivo La Granja"
+    "venue": "Claro Arena - Las Condes"
   },
   "c648deffc77ffafa": {
     "event_date": "2027-04-18",
@@ -5890,10 +5970,10 @@
     "venue": "Estadio Nacional - Ñuñoa"
   },
   "d5bab3e2c2b0a06e": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "d5bab3e2c2b0a06e",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopNatalia Jimenez - La Jimenez12 de junio 2027",
     "url": "https://www.puntoticket.com/natalia-jimenez",
@@ -6060,10 +6140,10 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "de2ada1f24595cdd": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "de2ada1f24595cdd",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ Pop-RockFito Paez16 de abril 2027",
     "url": "https://www.puntoticket.com/fito-paez-2027",
@@ -6180,10 +6260,10 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "e1877b4b6fab2a52": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "e1877b4b6fab2a52",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ UrbanoSinaka19 de marzo 2027",
     "url": "https://www.puntoticket.com/sinaka",
@@ -6300,20 +6380,20 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "e4a40d7fedabb54a": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "e4a40d7fedabb54a",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ AlternativaLPDomingo 28 de febrero, 21:00 hrs",
     "url": "https://www.puntoticket.com/lp-2027",
     "venue": "Quinta Vergara - Viña Del Mar"
   },
   "e501505c13a66da6": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "e501505c13a66da6",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Espacio Riesco - Huechuraba/ FestivalLOVE THE 90'S - Espacio Riesco 202721 de marzo 2027",
     "url": "https://www.puntoticket.com/love-the-90s-espacio-riesco-2027",
@@ -6549,6 +6629,16 @@
     "url": "https://www.puntoticket.com/javiera-mena-2026",
     "venue": "Quinta Vergara - Viña Del Mar"
   },
+  "eece62c95cbe309c": {
+    "event_date": "2027-10-29",
+    "genre": "F",
+    "id": "eece62c95cbe309c",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "source": "puntoticket",
+    "title": "Teatro Coliseo - Santiago Centro/ CumbiaLos Mirlos31 de diciembre 2026",
+    "url": "https://www.puntoticket.com/evento/los-mirlos-teatro-coliseo-dic-2026",
+    "venue": "Claro Arena - Las Condes"
+  },
   "eeed414d7c2a41b6": {
     "event_date": "2027-11-04",
     "genre": "Rock Faith No More",
@@ -6650,20 +6740,20 @@
     "venue": "Media Luna Colbun - Maule"
   },
   "f198d5dda6608f7b": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "f198d5dda6608f7b",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Espacio Riesco - Huechuraba/ ReggaetónI Love Reggaeton Chile - Espacio Riesco 202720 de marzo 2027",
     "url": "https://www.puntoticket.com/i-love-reggaeton-2027",
     "venue": "Quinta Vergara - Viña Del Mar"
   },
   "f22346b66858d669": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "f22346b66858d669",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopHa*Ash - No Me Hablen De Amor Tour",
     "url": "https://www.puntoticket.com/ha-ash",
@@ -6740,20 +6830,20 @@
     "venue": "Claro Arena - Las Condes"
   },
   "f41c06eaa4100d86": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "f41c06eaa4100d86",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ UrbanoDe La Rose13 de diciembre 2026",
     "url": "https://www.puntoticket.com/de-la-rose-2026",
     "venue": "Quinta Vergara - Viña Del Mar"
   },
   "f426f251983505cd": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "f426f251983505cd",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Jardines El Mercurio - Vitacura/ ExposiciónLa Cava Jumbo 2026",
     "url": "https://www.puntoticket.com/la-cava-jumbo",
@@ -6850,10 +6940,10 @@
     "venue": "Club Chocolate, Barrio Bellavista - Recoleta"
   },
   "f796c4070ea0bd42": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "f796c4070ea0bd42",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ Synth PopThe Human League 202716 de abril 2027",
     "url": "https://www.puntoticket.com/evento/the-human-league-teatro-caupolican-abr-2026",
@@ -6880,14 +6970,14 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "f848a1b1653a4cb4": {
-    "event_date": "2026-12-13",
+    "event_date": "2027-10-29",
     "genre": "F",
     "id": "f848a1b1653a4cb4",
-    "raw_context": "Polideportivo La Granja / Fútbol Colo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura 13 de diciembre 2026 Teatro Aula Magna - USM Valparaíso / Murga Agárrate Catalina 24 de abril 2027 Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Santander Arena - Santiago ",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
     "source": "puntoticket",
     "title": "Teatro Municipal de Santiago - Santiago Centro/ RockStewart Copeland - Police Deranged for Orchestra08 de octubre 2027",
     "url": "https://www.puntoticket.com/evento/stewart-copeland-2027",
-    "venue": "Polideportivo La Granja"
+    "venue": "Claro Arena - Las Condes"
   },
   "f8aa4bea6900aeb2": {
     "event_date": "2026-11-20",
@@ -7020,10 +7110,10 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "fd15c454eaaeeae9": {
-    "event_date": "2027-03-19",
+    "event_date": "2027-02-23",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "fd15c454eaaeeae9",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Pop Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO Santander Arena - Santiago Centro / Urbano Sinaka 19 de marzo 2027 Estadio Nacional - Ñuñoa / Boleros",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RománticoMelendi - Pop Rock Tour Latam21 de abril 2027",
     "url": "https://www.puntoticket.com/melendi",
@@ -7118,6 +7208,16 @@
     "title": "Estadio Santa Laura - Universidad SEK - Independencia/ FútbolUnión Española vs. Universidad Católica - Liga Femenina - Cuartos de Final30 de septiembre 2026",
     "url": "https://www.puntoticket.com/evento/union-espanola-universidad-catolica-ligafemenina-octavosdefinal",
     "venue": "Estadio Monumental - Macul"
+  },
+  "feb32a8c7dd18c5d": {
+    "event_date": "2027-10-29",
+    "genre": "F",
+    "id": "feb32a8c7dd18c5d",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "source": "puntoticket",
+    "title": "Claro Arena - Las Condes/ FútbolUniversidad Católica - Lista de espera abonos 2027Lista Espera Abonos 2027",
+    "url": "https://www.puntoticket.com/evento/universidad-catolica-lista-espera-abonos-2027",
+    "venue": "Claro Arena - Las Condes"
   },
   "fecf21d4bae5e177": {
     "event_date": "2027-11-04",
