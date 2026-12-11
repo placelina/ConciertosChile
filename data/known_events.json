@@ -160,10 +160,10 @@
     "venue": "Estadio Monumental - Macul"
   },
   "0516862c8ecc850d": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "0516862c8ecc850d",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopLali + Miranda! - BOM [ BAILAR O MORIR TOUR ]14 de febrero 2027",
     "url": "https://www.puntoticket.com/miranda-y-lali-2027",
@@ -370,14 +370,14 @@
     "venue": "Club Hípico - Santiago Centro"
   },
   "0e2641b302e9860f": {
-    "event_date": "2027-10-29",
+    "event_date": "2026-12-13",
     "genre": "F",
     "id": "0e2641b302e9860f",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
     "source": "puntoticket",
     "title": "Polideportivo La Granja/ FútbolColo-Colo vs. Coquimbo Unido - Campeonato Primera Futsal - Final Clausura13 de diciembre 2026",
     "url": "https://www.puntoticket.com/evento/campeonato-futsal-anfp2026-final-clausura",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "0e65767627155935": {
     "event_date": "2027-03-29",
@@ -410,10 +410,10 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "0fd3d18dc6902b42": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "0fd3d18dc6902b42",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ FestivalCaribe Music Fest21 de diciembre 2026",
     "url": "https://www.puntoticket.com/caribe-music-fest-2026",
@@ -440,14 +440,24 @@
     "venue": "Quinta Vergara - Viña Del Mar"
   },
   "109635576852cfe8": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "109635576852cfe8",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ MetalCavalera Chaos A.D.04 de marzo 2027",
     "url": "https://www.puntoticket.com/cavalera-chaos-en-chile",
     "venue": "Quinta Vergara - Viña Del Mar"
+  },
+  "126afc38d177a125": {
+    "event_date": "2026-12-13",
+    "genre": "F",
+    "id": "126afc38d177a125",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
+    "source": "puntoticket",
+    "title": "Estadio El Teniente - Rancagua/ FútbolColo-Colo vs Universidad de Chile - Final Copa Chile 202613 de diciembre 2026",
+    "url": "https://www.puntoticket.com/evento/final-copa-chile-2026-rancagua",
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "12b547d25ad2715f": {
     "event_date": "2026-12-06",
@@ -520,14 +530,14 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "147071102e74c419": {
-    "event_date": "2027-10-29",
+    "event_date": "2026-12-13",
     "genre": "F",
     "id": "147071102e74c419",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ VallenatoElder Dayan + Enaldo Barrera - 2 Generaciones, 2 Leyendas06 de marzo 2027",
     "url": "https://www.puntoticket.com/evento/2-generaciones-2-leyendas-teatro-caupolican-marzo-2027",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "14a70ad4fff4e1b2": {
     "event_date": "2026-09-12",
@@ -849,6 +859,16 @@
     "url": "https://www.puntoticket.com/def-leppard",
     "venue": "Rock"
   },
+  "1f67bc4f8bbf043f": {
+    "event_date": "2026-12-19",
+    "genre": "Festival Festival Internacional de la Canci",
+    "id": "1f67bc4f8bbf043f",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
+    "source": "puntoticket",
+    "title": "Cúpula Parque O'Higgins - Santiago Centro/ PopLola Young - Side Show Lolla 2027",
+    "url": "https://www.puntoticket.com/evento/lola-young-2027",
+    "venue": "Quinta Vergara - Viña Del Mar"
+  },
   "1ff5a6325630ae23": {
     "event_date": "2026-11-19",
     "genre": "Fan Meeting Hwang In Youp",
@@ -898,6 +918,16 @@
     "title": "Claro Arena - Las Condes/ FútbolUniversidad Católica vs. Huachipato - Liga de Primera Mercado Libre - Fecha 2929 de noviembre 2026",
     "url": "https://www.puntoticket.com/evento/universidad-catolica-vs-huachipato-ligaprimera-2026",
     "venue": "Claro Arena - Las Condes"
+  },
+  "223c9a81d8e4e5f6": {
+    "event_date": "2026-12-19",
+    "genre": "Festival Festival Internacional de la Canci",
+    "id": "223c9a81d8e4e5f6",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
+    "source": "puntoticket",
+    "title": "Santander Arena - Santiago Centro/ MúsicaQuevedo - El Baifo Tour 202704 de mayo 2027",
+    "url": "https://www.puntoticket.com/quevedo-2027",
+    "venue": "Quinta Vergara - Viña Del Mar"
   },
   "223f0390119bc0ff": {
     "event_date": "2026-12-13",
@@ -1000,14 +1030,14 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "26bf4e8e2a5c40b4": {
-    "event_date": "2027-10-29",
-    "genre": "F",
+    "event_date": "2026-12-19",
+    "genre": "Festival Festival Internacional de la Canci",
     "id": "26bf4e8e2a5c40b4",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RománticoAlejandro Sanz04 de marzo 2027",
     "url": "https://www.puntoticket.com/alejandro-sanz-live-scl-2027",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Quinta Vergara - Viña Del Mar"
   },
   "26da08407d5a283f": {
     "event_date": "2026-09-20",
@@ -1070,14 +1100,14 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "28be448a56226674": {
-    "event_date": "2027-10-29",
+    "event_date": "2026-12-13",
     "genre": "F",
     "id": "28be448a56226674",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
     "source": "puntoticket",
     "title": "Fortin Cruzado, San Carlos de Apoquindo - Las Condes/ FútbolEscuela Fútbol UC - Campamento Kinder Verano 202715 de enero 2027",
     "url": "https://www.puntoticket.com/evento/escuela-futbol-uc-campamento-verano-kinder-2027",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "28c4f4a2fbe91c2a": {
     "event_date": "2026-12-13",
@@ -1170,10 +1200,10 @@
     "venue": "Movistar Arena - Santiago Centro"
   },
   "2b2dbb67fd445c28": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "2b2dbb67fd445c28",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Espacio Riesco - Huechuraba/ Techno44 | KOBOSIL ALL NIGHT LONG X Respira17 de julio 2027",
     "url": "https://www.puntoticket.com/44-kobosil-all-night-long",
@@ -1190,10 +1220,10 @@
     "venue": "Teatro Coliseo - Santiago Centro"
   },
   "2b720fb61455f895": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "2b720fb61455f895",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopMaluma - Loco x Volver",
     "url": "https://www.puntoticket.com/maluma-2027",
@@ -1210,14 +1240,14 @@
     "venue": "Espacio Riesco - Huechuraba"
   },
   "2be3c39120006a76": {
-    "event_date": "2027-10-29",
+    "event_date": "2026-12-13",
     "genre": "F",
     "id": "2be3c39120006a76",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
     "source": "puntoticket",
     "title": "Teatro Coliseo - Santiago Centro/ EspecialesNoelia Pace - Presenta MEDIUMNIDAD12 de junio 2027",
     "url": "https://www.puntoticket.com/noelia-pace-chile",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "2c42d5357032486c": {
     "event_date": "2026-08-16",
@@ -1450,10 +1480,10 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "36a724b7fa4f0263": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "36a724b7fa4f0263",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ ReggaetónJere Klein - El Llamado11 de diciembre 2026",
     "url": "https://www.puntoticket.com/el-llamado-jere-klein-2026",
@@ -1590,14 +1620,14 @@
     "venue": null
   },
   "3bf9739ce12fe9b3": {
-    "event_date": "2027-10-29",
-    "genre": "F",
+    "event_date": "2026-12-19",
+    "genre": "Festival Festival Internacional de la Canci",
     "id": "3bf9739ce12fe9b3",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Estadio Nacional - Ñuñoa/ SinfoníaConcierto Sinfónico Nacional19 de diciembre 2026",
     "url": "https://www.puntoticket.com/concierto-sinfonico-nacional",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Quinta Vergara - Viña Del Mar"
   },
   "3c4f5f5903179ac0": {
     "event_date": "2027-06-11",
@@ -1800,10 +1830,10 @@
     "venue": "Estadio Monumental - Macul"
   },
   "43282729b784c0f7": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "43282729b784c0f7",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ CumbiaNoche de Cumbión - Con Chico Trujillo15 de enero 2027",
     "url": "https://www.puntoticket.com/evento/noche-de-cumbion-teatro-caupolican-ene-2027",
@@ -1888,6 +1918,16 @@
     "title": "Parque Ciudad Empresarial - Huechuraba/ FiestaPiknic Electronik #5 - Dawn Patrol (Maz b2b Antdot) | Rossi06 de diciembre 2026",
     "url": "https://www.puntoticket.com/piknicelectronik-dic",
     "venue": "Cúpula Parque O'Higgins - Santiago Centro"
+  },
+  "44f06bfb0d6e7c4e": {
+    "event_date": "2026-12-19",
+    "genre": "Festival Festival Internacional de la Canci",
+    "id": "44f06bfb0d6e7c4e",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
+    "source": "puntoticket",
+    "title": "Teatro Coliseo - Santiago Centro/ RockGeese - Side Show Lolla 202716 de marzo 2027",
+    "url": "https://www.puntoticket.com/evento/geese-2027",
+    "venue": "Quinta Vergara - Viña Del Mar"
   },
   "4561fa5bcd94c9ec": {
     "event_date": "2026-10-23",
@@ -2000,20 +2040,20 @@
     "venue": "Claro Arena - Las Condes"
   },
   "4a03ce136a953329": {
-    "event_date": "2027-10-29",
+    "event_date": "2026-12-13",
     "genre": "F",
     "id": "4a03ce136a953329",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
     "source": "puntoticket",
     "title": "Teatro Aula Magna - USM Valparaíso/ MurgaAgárrate Catalina24 de abril 2027",
     "url": "https://www.puntoticket.com/agarrate-catalina-2027",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "4a32961437c19bec": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "4a32961437c19bec",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RománticoSin Bandera - Escenas Tour 202702 de marzo 2027",
     "url": "https://www.puntoticket.com/sin-bandera",
@@ -2030,10 +2070,10 @@
     "venue": "Claro Arena - Las Condes"
   },
   "4a6318f851829a16": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "4a6318f851829a16",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ BolerosCatalina y Las Bordonas de Oro 202611 de diciembre 2026",
     "url": "https://www.puntoticket.com/catalina-y-las-bordonas-de-oro-2026",
@@ -2160,14 +2200,14 @@
     "venue": "Teatro Coliseo - Santiago Centro"
   },
   "50a3da9c7f29e11e": {
-    "event_date": "2027-10-29",
+    "event_date": "2026-12-13",
     "genre": "F",
     "id": "50a3da9c7f29e11e",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
     "source": "puntoticket",
     "title": "Cúpula Parque O'Higgins - Santiago Centro/ SambaTURMA DO PAGODE05 de marzo 2027",
     "url": "https://www.puntoticket.com/evento/turma-do-pagode-cupula-mar-2027",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "5124409cbcc2e65b": {
     "event_date": "2027-02-12",
@@ -2300,10 +2340,10 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "57c93f0898efb609": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "57c93f0898efb609",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ ReggaetónJay Wheeler - World Tour Jay Wheeler",
     "url": "https://www.puntoticket.com/jay-wheeler",
@@ -2420,10 +2460,10 @@
     "venue": "Espacio Riesco - Huechuraba"
   },
   "5c8adfab461093b3": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "5c8adfab461093b3",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RománticoIsabel Pantoja25 de mayo 2027",
     "url": "https://www.puntoticket.com/isabel-pantoja",
@@ -2500,10 +2540,10 @@
     "venue": "Quinta Vergara - Viña Del Mar"
   },
   "5de1090c2ebcb06a": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "5de1090c2ebcb06a",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Teatro Coliseo - Santiago Centro/ MetalTarja - Frisson Live 202707 de junio 2027",
     "url": "https://www.puntoticket.com/tarja",
@@ -2620,10 +2660,10 @@
     "venue": "Cúpula Parque O'Higgins - Santiago Centro"
   },
   "660f4136f69f1abc": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "660f4136f69f1abc",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RancherasJessi Uribe27 de junio 2027",
     "url": "https://www.puntoticket.com/jessi-uribe-2027",
@@ -3130,10 +3170,10 @@
     "venue": "Centro de Eventos Basel - Independencia"
   },
   "77c12673fe9c15dc": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "77c12673fe9c15dc",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RománticoRicardo Montaner - El Último Regreso18 de marzo 2027",
     "url": "https://www.puntoticket.com/ricardo-montaner-el-ultimo-regreso-2027",
@@ -3190,10 +3230,10 @@
     "venue": "Espacio Riesco - Huechuraba"
   },
   "7a6c8f0a0a1d221b": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "7a6c8f0a0a1d221b",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Teatro Coliseo - Santiago Centro/ PopKatseye - EL GRAN CONCIERTO, TRIBUTE EXPERIENCE TOUR",
     "url": "https://www.puntoticket.com/katseye-el-gran-concierto-tribute-experience-tour",
@@ -3270,10 +3310,10 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "7d9cc86d2e570729": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "7d9cc86d2e570729",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ ReggaetónNicky Jam20 de mayo 2027",
     "url": "https://www.puntoticket.com/nicky-jam",
@@ -3510,14 +3550,14 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "85757a6f9f654fdf": {
-    "event_date": "2027-10-29",
+    "event_date": "2026-12-13",
     "genre": "F",
     "id": "85757a6f9f654fdf",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
     "source": "puntoticket",
     "title": "-/ FiestaPiknic ElectronikEnero 2027 - Abril 2027",
     "url": "https://www.puntoticket.com/piknicelectronik",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "8583062f499c08af": {
     "event_date": "2026-10-03",
@@ -3560,10 +3600,10 @@
     "venue": "Claro Arena - Las Condes"
   },
   "879986068d0c6aa0": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "879986068d0c6aa0",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ Pop LatinoAna Gabriel - Tour 2027 Claro de Luna",
     "url": "https://www.puntoticket.com/ana-gabriel",
@@ -3780,14 +3820,14 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "8ebd1d0ca6f85308": {
-    "event_date": "2027-10-29",
+    "event_date": "2026-12-13",
     "genre": "F",
     "id": "8ebd1d0ca6f85308",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ Música Popular ColombianaLa noche de los Agropecuarios en Chile30 de abril 2027",
     "url": "https://www.puntoticket.com/la-noche-de-los-agropecuarios-2026",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "8f0399cf7d6a77ac": {
     "event_date": "2027-06-11",
@@ -3840,10 +3880,10 @@
     "venue": "Teatro Coliseo - Santiago Centro"
   },
   "90bbf56c6b9ecdb4": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "90bbf56c6b9ecdb4",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopJuanes29 de octubre 2027",
     "url": "https://www.puntoticket.com/juanes-2027",
@@ -3930,10 +3970,10 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "946a5b8109f1dbb8": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "946a5b8109f1dbb8",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ ReggaeCultura Profética25 de abril 2027",
     "url": "https://www.puntoticket.com/cultura-profetica-2027",
@@ -4320,10 +4360,10 @@
     "venue": "Fiesta Electrónica"
   },
   "a1a0f8839bfc0af8": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "a1a0f8839bfc0af8",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopBabymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO",
     "url": "https://www.puntoticket.com/babymonster-live-scl-2027",
@@ -4510,10 +4550,10 @@
     "venue": "Teatro Coliseo - Santiago Centro"
   },
   "a978fc48093e81ca": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "a978fc48093e81ca",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ UrbanoLa Reina del Flow16 de diciembre 2026",
     "url": "https://www.puntoticket.com/la-reina-del-flow-santander-arena-2026",
@@ -4598,6 +4638,16 @@
     "title": "Claro Arena - Las Condes/ Infantil31 Minutos - Radio Guaripolo20 de diciembre 2026",
     "url": "https://www.puntoticket.com/31-minutos-claro-arena",
     "venue": "Estadio Monumental - Macul"
+  },
+  "adc0a598310544bb": {
+    "event_date": "2026-12-19",
+    "genre": "Festival Festival Internacional de la Canci",
+    "id": "adc0a598310544bb",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
+    "source": "puntoticket",
+    "title": "Cúpula Parque O'Higgins - Santiago Centro/ Indie PopMalcolm Todd - Side Show Lolla 202716 de marzo 2027",
+    "url": "https://www.puntoticket.com/evento/malcolm-todd-2027",
+    "venue": "Quinta Vergara - Viña Del Mar"
   },
   "ae641d628e4fd505": {
     "event_date": "2026-06-25",
@@ -5180,10 +5230,10 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "c03a318f8087027e": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "c03a318f8087027e",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ UrbanoRels B",
     "url": "https://www.puntoticket.com/rels-b",
@@ -5280,10 +5330,10 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "c24b30e01b29b98f": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "c24b30e01b29b98f",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ Pop LatinoLos Vasquez - El Último Movistar Arena12 de diciembre 2026",
     "url": "https://www.puntoticket.com/los-vasquez-el-ultimo-movistar-2026",
@@ -5320,14 +5370,14 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "c3a1e66276797153": {
-    "event_date": "2027-10-29",
+    "event_date": "2026-12-13",
     "genre": "F",
     "id": "c3a1e66276797153",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
     "source": "puntoticket",
     "title": "Teatro Coliseo - Santiago Centro/ RockLa Floripondio + Hesse Kassel02 de enero 2027",
     "url": "https://www.puntoticket.com/lafloripondio-hessekassel",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "c3a80808e18571d7": {
     "event_date": "2026-11-10",
@@ -5440,14 +5490,14 @@
     "venue": "Rancheras"
   },
   "c62e1951d0dce735": {
-    "event_date": "2027-10-29",
+    "event_date": "2026-12-13",
     "genre": "F",
     "id": "c62e1951d0dce735",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
     "source": "puntoticket",
     "title": "Freedom - Recoleta/ EspecialesBest Of 202611 de diciembre 2026",
     "url": "https://www.puntoticket.com/evento/best-of-2026-freedom-dic-2026",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "c648deffc77ffafa": {
     "event_date": "2027-04-18",
@@ -5498,6 +5548,16 @@
     "title": "VER MÁS",
     "url": "https://www.puntoticket.com/bienvenida-primavera-fest",
     "venue": "Festival"
+  },
+  "c75190ab83780d90": {
+    "event_date": "2026-12-19",
+    "genre": "Festival Festival Internacional de la Canci",
+    "id": "c75190ab83780d90",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
+    "source": "puntoticket",
+    "title": "Cúpula Parque O'Higgins - Santiago Centro/ Indie PopTove Lo - Club Fauna Presenta:28 de mayo 2027",
+    "url": "https://www.puntoticket.com/evento/tov-lo-cupula-parque-ohiggins",
+    "venue": "Quinta Vergara - Viña Del Mar"
   },
   "c85ba35240a576c2": {
     "event_date": "2027-02-23",
@@ -5970,10 +6030,10 @@
     "venue": "Estadio Nacional - Ñuñoa"
   },
   "d5bab3e2c2b0a06e": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "d5bab3e2c2b0a06e",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopNatalia Jimenez - La Jimenez12 de junio 2027",
     "url": "https://www.puntoticket.com/natalia-jimenez",
@@ -6140,10 +6200,10 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "de2ada1f24595cdd": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "de2ada1f24595cdd",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ Pop-RockFito Paez16 de abril 2027",
     "url": "https://www.puntoticket.com/fito-paez-2027",
@@ -6260,10 +6320,10 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "e1877b4b6fab2a52": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "e1877b4b6fab2a52",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ UrbanoSinaka19 de marzo 2027",
     "url": "https://www.puntoticket.com/sinaka",
@@ -6380,20 +6440,20 @@
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
   "e4a40d7fedabb54a": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "e4a40d7fedabb54a",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ AlternativaLPDomingo 28 de febrero, 21:00 hrs",
     "url": "https://www.puntoticket.com/lp-2027",
     "venue": "Quinta Vergara - Viña Del Mar"
   },
   "e501505c13a66da6": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "e501505c13a66da6",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Espacio Riesco - Huechuraba/ FestivalLOVE THE 90'S - Espacio Riesco 202721 de marzo 2027",
     "url": "https://www.puntoticket.com/love-the-90s-espacio-riesco-2027",
@@ -6630,14 +6690,14 @@
     "venue": "Quinta Vergara - Viña Del Mar"
   },
   "eece62c95cbe309c": {
-    "event_date": "2027-10-29",
+    "event_date": "2026-12-13",
     "genre": "F",
     "id": "eece62c95cbe309c",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
     "source": "puntoticket",
     "title": "Teatro Coliseo - Santiago Centro/ CumbiaLos Mirlos31 de diciembre 2026",
     "url": "https://www.puntoticket.com/evento/los-mirlos-teatro-coliseo-dic-2026",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "eeed414d7c2a41b6": {
     "event_date": "2027-11-04",
@@ -6740,20 +6800,20 @@
     "venue": "Media Luna Colbun - Maule"
   },
   "f198d5dda6608f7b": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "f198d5dda6608f7b",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Espacio Riesco - Huechuraba/ ReggaetónI Love Reggaeton Chile - Espacio Riesco 202720 de marzo 2027",
     "url": "https://www.puntoticket.com/i-love-reggaeton-2027",
     "venue": "Quinta Vergara - Viña Del Mar"
   },
   "f22346b66858d669": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "f22346b66858d669",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopHa*Ash - No Me Hablen De Amor Tour",
     "url": "https://www.puntoticket.com/ha-ash",
@@ -6830,20 +6890,20 @@
     "venue": "Claro Arena - Las Condes"
   },
   "f41c06eaa4100d86": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "f41c06eaa4100d86",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ UrbanoDe La Rose13 de diciembre 2026",
     "url": "https://www.puntoticket.com/de-la-rose-2026",
     "venue": "Quinta Vergara - Viña Del Mar"
   },
   "f426f251983505cd": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "f426f251983505cd",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Jardines El Mercurio - Vitacura/ ExposiciónLa Cava Jumbo 2026",
     "url": "https://www.puntoticket.com/la-cava-jumbo",
@@ -6940,10 +7000,10 @@
     "venue": "Club Chocolate, Barrio Bellavista - Recoleta"
   },
   "f796c4070ea0bd42": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "f796c4070ea0bd42",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Santander Arena - Santiago Centro / Romántico Alejandro Sanz 04 de marzo 2027 Santander Arena - Santiago Centro / Pop Ba",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ Synth PopThe Human League 202716 de abril 2027",
     "url": "https://www.puntoticket.com/evento/the-human-league-teatro-caupolican-abr-2026",
@@ -6968,6 +7028,16 @@
     "title": "Teatro Coliseo - Santiago Centro/ PunkEterna Inocencia - 25 años de A los Que Se Han Apagado24 de octubre 2026",
     "url": "https://www.puntoticket.com/eterna-coliseo-2026",
     "venue": "Santander Arena - Santiago Centro"
+  },
+  "f8184885fbc83938": {
+    "event_date": "2026-12-13",
+    "genre": "F",
+    "id": "f8184885fbc83938",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
+    "source": "puntoticket",
+    "title": "Teatro Coliseo - Santiago Centro/ MetalWhite Lion - 40 YEARS OF PRIDE31 de agosto 2027",
+    "url": "https://www.puntoticket.com/evento/white-lion-2027",
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "f848a1b1653a4cb4": {
     "event_date": "2027-10-29",
@@ -7210,14 +7280,14 @@
     "venue": "Estadio Monumental - Macul"
   },
   "feb32a8c7dd18c5d": {
-    "event_date": "2027-10-29",
+    "event_date": "2026-12-13",
     "genre": "F",
     "id": "feb32a8c7dd18c5d",
-    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica - Lista de espera abonos 2027 Lista Espera Abonos 2027 Santander Arena - Santiago Centro / Pop Juanes 29 de octubre 2027 Santander Arena - Santiago Centro / Rancheras Jessi Uribe 27 de junio 2027 Santander Arena - Santiago Centro / Urbano Sinaka",
+    "raw_context": "Estadio El Teniente - Rancagua / Fútbol Colo-Colo vs Universidad de Chile - Final Copa Chile 2026 13 de diciembre 2026 Santander Arena - Santiago Centro / Música Quevedo - El Baifo Tour 2027 04 de mayo 2027 Cúpula Parque O'Higgins - Santiago Centro / Indie Pop Tove Lo - Club Fauna Presenta: 28 de ma",
     "source": "puntoticket",
     "title": "Claro Arena - Las Condes/ FútbolUniversidad Católica - Lista de espera abonos 2027Lista Espera Abonos 2027",
     "url": "https://www.puntoticket.com/evento/universidad-catolica-lista-espera-abonos-2027",
-    "venue": "Claro Arena - Las Condes"
+    "venue": "Estadio El Teniente - Rancagua"
   },
   "fecf21d4bae5e177": {
     "event_date": "2027-11-04",
