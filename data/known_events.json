@@ -2150,10 +2150,10 @@
     "venue": "Movistar Arena - Santiago Centro"
   },
   "4c74b3364eda2d8b": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "4c74b3364eda2d8b",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Cúpula Parque O'Higgins - Santiago Centro / Pop Lola Young - Side Show Lolla 2027 Teatro Caupolicán - Santiago Centro / ",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ Pop PunkSimple Plan08 de mayo 2027",
     "url": "https://www.puntoticket.com/simple-plan-2027",
@@ -2879,6 +2879,16 @@
     "url": "https://www.puntoticket.com/evento/edocaroe-palermo-octubre",
     "venue": "Santander Arena - Santiago Centro"
   },
+  "6b72b70fff7885d7": {
+    "event_date": "2026-12-14",
+    "genre": "F",
+    "id": "6b72b70fff7885d7",
+    "raw_context": "Claro Arena - Las Condes / Fútbol Universidad Católica vs. Everton - Partido De Definición Chile 4 14 de diciembre 2026 Teatro Coliseo - Santiago Centro / Rock Alternativo Angine de Poitrine - Side Show Lolla 2027 15 de marzo 2027 Teatro Caupolicán - Santiago Centro / Pop Alternativo Tomora - Side S",
+    "source": "puntoticket",
+    "title": "Hotel Campanario - La Serena/ Fiesta ElectrónicaMandala Sunset - La Serena02 de enero 2027",
+    "url": "https://www.puntoticket.com/evento/mandala-sunset-la-serena",
+    "venue": "Claro Arena - Las Condes"
+  },
   "6c246898a8b70754": {
     "event_date": "2026-12-18",
     "genre": "Pop Aqross",
@@ -3400,10 +3410,10 @@
     "venue": "Teatro La Cúpula - Santiago Centro"
   },
   "7f50d5a1076c6789": {
-    "event_date": "2027-02-23",
+    "event_date": "2026-12-19",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "7f50d5a1076c6789",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Boleros Macha y El Bloque Depresivo Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World Tour 20",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Estadio Nacional - Ñuñoa / Sinfonía Concierto Sinfónico Nacional 19 de diciembre 2026 Cúpula Parque O'Higgins - Santiago Centro / Pop Lola Young - Side Show Lolla 2027 Teatro Caupolicán - Santiago Centro / ",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ RockEurope - Come this madness South American Tour 2027 Special Guest: Jayler18 de abril 2027",
     "url": "https://www.puntoticket.com/europe",
@@ -7180,10 +7190,10 @@
     "venue": "Claro Arena - Las Condes"
   },
   "fbed234a8c246956": {
-    "event_date": "2026-12-13",
+    "event_date": "2026-12-14",
     "genre": "Presencial Anuel AA",
     "id": "fbed234a8c246956",
-    "raw_context": "Reggaetón / Presencial Anuel AA - World Tour 13 de diciembre 2026 al 19 de diciembre 2026 VER MÁS",
+    "raw_context": "Reggaetón / Presencial Anuel AA - World Tour 14 de diciembre 2026 al 19 de diciembre 2026 VER MÁS",
     "source": "puntoticket",
     "title": "VER MÁS",
     "url": "https://www.puntoticket.com/anuel-aa-world-tour",
