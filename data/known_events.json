@@ -5369,6 +5369,16 @@
     "url": "https://www.puntoticket.com/ricardo-arjona-2026",
     "venue": "Baladas"
   },
+  "baba337f605cb4f4": {
+    "event_date": "2027-05-01",
+    "genre": "Reggaet",
+    "id": "baba337f605cb4f4",
+    "raw_context": "Santander Arena - Santiago Centro / Reggaetón Omar Courtz Cúpula Parque O'Higgins - Santiago Centro / Punk Marky Ramone 01 de mayo 2027 Santander Arena - Santiago Centro / Metal KING DIAMOND + AMON AMARTH 29 de abril 2027 Claro Arena - Las Condes / Fútbol Universidad Católica - Abonos 2027 Temporada",
+    "source": "puntoticket",
+    "title": "Arena Hipódromo - Independencia/ FiestaAÑO NUEVO   - “VIVE 2027”31 de diciembre 2026",
+    "url": "https://www.puntoticket.com/evento/ano-nuevo-vive-2027",
+    "venue": "Santander Arena - Santiago Centro"
+  },
   "bad1c322889920a8": {
     "event_date": "2026-12-20",
     "genre": "Deportes Hype Chile",
@@ -5590,14 +5600,14 @@
     "venue": "Santander Arena - Santiago Centro"
   },
   "c1474f955e4ca6fb": {
-    "event_date": "2026-11-08",
-    "genre": "Presencial Circo Pastelito y Tachuela Chico",
+    "event_date": "2027-05-01",
+    "genre": "Reggaet",
     "id": "c1474f955e4ca6fb",
-    "raw_context": "Circo / Presencial Circo Pastelito y Tachuela Chico - Festival del Circo 08 de noviembre 2026 VER MÁS",
+    "raw_context": "Santander Arena - Santiago Centro / Reggaetón Omar Courtz Cúpula Parque O'Higgins - Santiago Centro / Punk Marky Ramone 01 de mayo 2027 Santander Arena - Santiago Centro / Metal KING DIAMOND + AMON AMARTH 29 de abril 2027 Claro Arena - Las Condes / Fútbol Universidad Católica - Abonos 2027 Temporada",
     "source": "puntoticket",
-    "title": "VER MÁS",
+    "title": "Costado Easy - Quillota/ CircoCirco Pastelito y Tachuela Chico - PAYASO",
     "url": "https://www.puntoticket.com/circo-pastelito",
-    "venue": "Circo"
+    "venue": "Santander Arena - Santiago Centro"
   },
   "c14ca75c1d1dbc69": {
     "event_date": "2027-04-16",
@@ -7250,10 +7260,10 @@
     "venue": "Parque Cerrillos"
   },
   "f26578c3e6fda059": {
-    "event_date": "2026-12-31",
+    "event_date": "2027-05-01",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "f26578c3e6fda059",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Reggaetón Anuel AA - World Tour Espacio Riesco - Huechuraba / Fiesta Electrónica Anyma 31 de diciembre 2026 Espacio Riesco - Huechuraba / Techno Respira Presenta Kuko y J",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Santander Arena - Santiago Centro / Reggaetón Omar Courtz Cúpula Parque O'Higgins - Santiago Centro / Punk Marky Ramone 01 de mayo 2027 Claro Arena - Las Condes / Romántico Laura Pausini - Yo canto World To",
     "source": "puntoticket",
     "title": "Santander Arena - Santiago Centro/ PopLouis Tomlinson - How Did We Get Here? Latin America Tour",
     "url": "https://www.puntoticket.com/louis-tomlinson-live-scl-2027",
