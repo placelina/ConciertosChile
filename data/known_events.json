@@ -1149,6 +1149,16 @@
     "url": "https://www.puntoticket.com/alex-manga-2026",
     "venue": "Teatro Caupolicán - Santiago Centro"
   },
+  "28ab28e195562f7b": {
+    "event_date": "2027-02-27",
+    "genre": "Reggaet",
+    "id": "28ab28e195562f7b",
+    "raw_context": "Santander Arena - Santiago Centro / Reggaetón Omar Courtz Claro Arena - Las Condes / Fútbol Universidad Católica - Abonos 2027 Temporada 2027 Espacio Riesco - Huechuraba / Electrónica Respira Presenta: Novah 27 de febrero 2027 Arena Hipódromo - Independencia / Fiesta AÑO NUEVO   - “VIVE 2027” 31 de ",
+    "source": "puntoticket",
+    "title": "Hotel Gavina - Iquique/ ComediaEl Guionista del Presidente - El Guionista del Presidente06 de febrero 2027",
+    "url": "https://www.puntoticket.com/evento/el-guionista-del-presidente-hotel-gavina-feb-2027",
+    "venue": "Santander Arena - Santiago Centro"
+  },
   "28be448a56226674": {
     "event_date": "2027-03-15",
     "genre": "Rock Alternativo Angine de Poitrine",
@@ -1930,10 +1940,10 @@
     "venue": "Estadio Monumental - Macul"
   },
   "43282729b784c0f7": {
-    "event_date": "2027-02-27",
+    "event_date": "2026-12-31",
     "genre": "Festival Festival Internacional de la Canci",
     "id": "43282729b784c0f7",
-    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Espacio Riesco - Huechuraba / Electrónica Respira Presenta: Novah 27 de febrero 2027 Espacio Riesco - Huechuraba / Fiesta Electrónica Anyma 31 de diciembre 2026 Claro Arena - Las Condes / Romántico Laura Pa",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Espacio Riesco - Huechuraba / Fiesta Electrónica Anyma 31 de diciembre 2026 Santander Arena - Santiago Centro / Reggaetón Omar Courtz Estadio Nacional - Ñuñoa / Romántico Luis Miguel - Tour 2027 Santander A",
     "source": "puntoticket",
     "title": "Teatro Caupolicán - Santiago Centro/ CumbiaNoche de Cumbión - Con Chico Trujillo15 de enero 2027",
     "url": "https://www.puntoticket.com/evento/noche-de-cumbion-teatro-caupolican-ene-2027",
@@ -2238,6 +2248,16 @@
     "title": "Club Chocolate, Barrio Bellavista - Recoleta/ RockThe Lemon Twigs15 de noviembre 2026",
     "url": "https://www.puntoticket.com/evento/the-lemon-twings-club-chocolate-nov-2026",
     "venue": "Teatro Coliseo - Santiago Centro"
+  },
+  "4c3b9f1e35c5aef2": {
+    "event_date": "2026-12-31",
+    "genre": "Festival Festival Internacional de la Canci",
+    "id": "4c3b9f1e35c5aef2",
+    "raw_context": "Quinta Vergara - Viña Del Mar / Festival Festival Internacional de la Canción de Viña del Mar Espacio Riesco - Huechuraba / Fiesta Electrónica Anyma 31 de diciembre 2026 Santander Arena - Santiago Centro / Reggaetón Omar Courtz Estadio Nacional - Ñuñoa / Romántico Luis Miguel - Tour 2027 Santander A",
+    "source": "puntoticket",
+    "title": "Espacio Riesco - Huechuraba/ ElectrónicaRespira Presenta: Novah27 de febrero 2027",
+    "url": "https://www.puntoticket.com/respirapresenta-novah",
+    "venue": "Quinta Vergara - Viña Del Mar"
   },
   "4c4cf80a60281bee": {
     "event_date": "2026-08-30",
